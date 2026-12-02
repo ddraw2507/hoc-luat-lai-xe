@@ -23,7 +23,7 @@ Script tính lại các con số: `python -E -P tools/analysis/meo_thong_ke.py`.
 | 3 ý | 326 | 33 % | 33 % | 34 % | | 33 % |
 | 4 ý | 166 | 22 % | 16 % | 25 % | **37 %** | 25 % |
 
-Ý 4 hay đúng ở câu 4 ý chủ yếu vì ý 4 thường là "Cả ba ý trên" (xem mục 2). **Đừng chọn theo vị trí.**
+Ý 4 hay đúng ở câu 4 ý chủ yếu vì ý 4 thường là "Cả ba ý trên" (xem phần **Kiểu phương án**). **Đừng chọn theo vị trí.**
 
 ## 2. Kiểu phương án — chọn hay loại
 
@@ -152,7 +152,7 @@ Học thuộc theo **nội dung đáp án**, không theo số câu hay vị trí
 
 1. **❤️ Sinh tồn** và **Ôn tập → 60 câu điểm liệt**: ôn đến khi đúng hết. Sai một câu điểm liệt là trượt dù đúng 29/30.
 2. **🗺️ Hành trình**: chạy hết chương 5 (biển báo, 19 chặng) và chương 6 (sa hình, 12 chặng). Đây là nơi mẹo không giúp được.
-3. **Chương 1 (180 câu)**: dùng mục 3–4 ở trên để loại nhanh, sau đó **⚡ Chớp nhoáng** với nguồn "Câu đang sai".
+3. **Chương 1 (180 câu)**: dùng phần **Từ khoá** và **Học thuộc các con số** ở trên để loại nhanh, sau đó **⚡ Chớp nhoáng** với nguồn "Câu đang sai".
 4. Thi thử đến khi **đạt liên tục 5 lần** (huy hiệu "Phong độ") rồi mới đi thi.
 
 ---

@@ -1,5 +1,6 @@
 """Ghép mục lục bài học (lesson_outline.json) với các Điều luật đã tách (law_articles.json) → lessons.json cho app.
 
+Phần "meo" (đầu danh sách): sinh từ docs/Meo-chon-dap-an-600-cau.md bằng build_tips.py.
 Phần "luat": mỗi bài ứng với 1 Điều, tìm theo tên Điều (so khớp mờ); ghi đè thủ công trong OVERRIDE khi tên bài
 của trường khác tên Điều. Các phần khác chưa có nguồn → html = null (app hiện "Sắp có").
 
@@ -72,6 +73,15 @@ def main():
                 lessons.append(lesson)
             groups_out.append({"title": g["title"], "lessons": lessons})
         parts_out.append({"id": part["id"], "title": part["title"], "source": part.get("source"), "groups": groups_out})
+
+    # Phần "Mẹo thi" (từ báo cáo thống kê bộ 600 câu) đứng đầu mục Học
+    tips_md = HERE.parent.parent / "docs" / "Meo-chon-dap-an-600-cau.md"
+    if tips_md.exists():
+        sys.path.insert(0, str(HERE))
+        from build_tips import tips_part
+        tips = tips_part(tips_md)
+        parts_out.insert(0, tips)
+        report.append(f"  Mẹo thi: {len(tips['groups'][0]['lessons'])} bài từ {tips_md.name}")
 
     out = {"parts": parts_out}
     (OUT / "lessons.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

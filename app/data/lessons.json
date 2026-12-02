@@ -1,6 +1,95 @@
 {
  "parts": [
   {
+   "id": "meo",
+   "title": "Mẹo thi — thống kê bộ 600 câu",
+   "source": "Phân tích bộ 600 câu hỏi (CV 2262/CSGT-P5)",
+   "groups": [
+    {
+     "title": "Mẹo chọn đáp án và học thuộc",
+     "lessons": [
+      {
+       "id": "meo-1",
+       "num": "1",
+       "title": "Kết luận nhanh",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<ol><li><b>Mẹo không đủ để đỗ.</b> Nếu chỉ chọn theo mẹo (không học), máy chấm được trung bình <b>13,7/30 câu</b> và <b>0 % đỗ</b> trên 20.000 đề mô phỏng. Đỗ cần ≥ 27/30 và không sai câu điểm liệt.</li><li><b>Mẹo có ích ở chương 1–4</b> (luật, văn hoá, kỹ thuật, cấu tạo): đúng 54–71 %, so với ~33 % khi đoán bừa. <b>Gần như vô dụng ở biển báo (38 %) và sa hình (42 %)</b>. Hai phần này chiếm <b>18/30 câu</b> của đề, và phải học bằng hình.</li><li>Vì vậy, dùng mẹo theo hai cách:<ul><li><b>loại nhanh</b> các ý gần như chắc chắn sai;</li><li><b>neo trí nhớ</b> cho những câu đã học (nhớ \"câu kiểu này đáp án có chữ gì\").</li></ul></li></ol>"
+      },
+      {
+       "id": "meo-2",
+       "num": "2",
+       "title": "Vị trí đáp án — không có quy luật đáng tin",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<table><thead><tr><th>Số ý</th><th>Số câu</th><th>Ý 1</th><th>Ý 2</th><th>Ý 3</th><th>Ý 4</th><th>Đoán bừa</th></tr></thead><tbody><tr><td>2 ý</td><td>108</td><td>52 %</td><td>48 %</td><td></td><td></td><td>50 %</td></tr><tr><td>3 ý</td><td>326</td><td>33 %</td><td>33 %</td><td>34 %</td><td></td><td>33 %</td></tr><tr><td>4 ý</td><td>166</td><td>22 %</td><td>16 %</td><td>25 %</td><td><b>37 %</b></td><td>25 %</td></tr></tbody></table>\n<p>Ý 4 hay đúng ở câu 4 ý chủ yếu vì ý 4 thường là \"Cả ba ý trên\" (xem phần <b>Kiểu phương án</b>). <b>Đừng chọn theo vị trí.</b></p>"
+      },
+      {
+       "id": "meo-3",
+       "num": "3",
+       "title": "Kiểu phương án — chọn hay loại",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<table><thead><tr><th>Gặp phương án…</th><th>Số câu có</th><th>Phương án đó đúng</th><th>Đoán bừa</th><th>Làm gì</th></tr></thead><tbody><tr><td>\"Ý 1 và ý 2\" / \"Ý 2 và ý 3\"</td><td>11</td><td><b>82 %</b></td><td>26 %</td><td>Ưu tiên chọn</td></tr><tr><td>\"Cả hai ý trên\" / \"Cả ba ý trên\"</td><td>91</td><td><b>65 %</b></td><td>31 %</td><td>Ưu tiên chọn, nhưng 1/3 vẫn sai (vd câu 5, 6, 19, 26), nên đọc các ý trước</td></tr><tr><td>\"Cả hai biển\" / \"Cả ba biển\"</td><td>51</td><td><b>18 %</b></td><td>29 %</td><td><b>Nghiêng về loại</b></td></tr><tr><td>\"Cả ba hướng\" / \"Cả hai hướng\"</td><td>9</td><td><b>11 %</b></td><td>31 %</td><td><b>Loại</b></td></tr><tr><td>\"Không … nào\" (không ý/biển/xe nào)</td><td>14</td><td><b>7 %</b></td><td>29 %</td><td><b>Loại</b></td></tr><tr><td>Ý dài nhất (câu không có ý \"Cả…/Ý…\")</td><td>312</td><td>51 %</td><td>36 %</td><td>Mẹo yếu, chỉ dùng khi bí</td></tr><tr><td>Câu Có/Không, Được/Không được, Đúng/Sai</td><td>20</td><td>phủ định đúng 60 %</td><td>50 %</td><td>Rất yếu, gần như đoán</td></tr></tbody></table>"
+      },
+      {
+       "id": "meo-4",
+       "num": "4",
+       "title": "Từ khoá trong phương án (chương 1–4)",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<p><b>Đọc chiều câu hỏi trước</b>, vì đây là bẫy lớn nhất:</p>\n<ul><li><b>Câu hỏi \"phải làm gì / xử lý thế nào / để bảo đảm an toàn\"</b> → chọn hướng <b>an toàn, thận trọng</b>. Chỉ còn đúng 1 ý không chứa từ nguy hiểm thì ý đó đúng <b>89 %</b> (24/27 câu).</li><li><b>Câu hỏi \"hành vi nào bị nghiêm cấm / không được\"</b> → đáp án lại là <b>hành vi nguy hiểm</b> (lạng lách, đánh võng, cầm điện thoại, dàn hàng ngang…). Ở loại câu này, <b>đừng</b> chọn ý \"an toàn\".</li></ul>\n<table><thead><tr><th>Phương án có chữ…</th><th>Đúng (số lần đúng / số lần xuất hiện)</th></tr></thead><tbody><tr><td>\"về số thấp\"</td><td><b>80 %</b> (8/10)</td></tr><tr><td>\"đèn chiếu gần\"</td><td>67 % (6/9)</td></tr><tr><td>\"không được\"</td><td>59 % (13/22)</td></tr><tr><td>\"giảm tốc độ\"</td><td>54 % (26/48)</td></tr><tr><td>\"dừng xe\"</td><td>52 % (11/21)</td></tr><tr><td>—</td><td>—</td></tr><tr><td>\"tăng tốc / tăng tốc độ\"</td><td><b>4 %</b> (1/28) → loại</td></tr><tr><td>\"kể cả\"</td><td><b>0 %</b> (0/8) → loại</td></tr><tr><td>\"nhanh chóng\"</td><td>9 % (2/22) → loại</td></tr><tr><td>\"chiếu xa\"</td><td>11 % (1/9) → loại</td></tr><tr><td>\"vượt qua\"</td><td>14 % (3/21) → loại</td></tr></tbody></table>\n<p>⚠ Ngoại lệ phải nhớ. <b>Câu 260 (điểm liệt)</b>: tay ga xe mô tô → <b>\"Tăng ga từ từ, giảm ga thật nhanh\"</b>. Đáp án có cả \"tăng\" lẫn \"nhanh\".</p>"
+      },
+      {
+       "id": "meo-5",
+       "num": "5",
+       "title": "Học thuộc các con số (những câu này 100 % nhớ được)",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<p><b>Tốc độ tối đa</b> (câu 144–157):</p>\n<table><thead><tr><th></th><th>Đường đôi / 1 chiều ≥ 2 làn</th><th>Đường 2 chiều / 1 chiều 1 làn</th></tr></thead><tbody><tr><td><b>Trong khu đông dân cư</b> (mọi xe cơ giới)</td><td><b>60</b> km/h</td><td><b>50</b> km/h</td></tr><tr><td><b>Ngoài khu đông dân cư</b> — ô tô chở người ≤ 28 chỗ (trừ buýt), tải ≤ 3,5 t</td><td><b>90</b></td><td><b>80</b></td></tr><tr><td>— ô tô chở người &gt; 28 chỗ (trừ buýt), tải &gt; 3,5 t (trừ xi téc)</td><td><b>80</b></td><td><b>70</b></td></tr><tr><td>— xe buýt, đầu kéo sơ mi rơ moóc, <b>xe mô tô</b>, ô tô chuyên dùng</td><td><b>70</b></td><td><b>60</b></td></tr><tr><td>— ô tô kéo rơ moóc / kéo xe khác, trộn bê tông, <b>xi téc</b></td><td><b>60</b></td><td><b>50</b></td></tr><tr><td>Xe gắn máy, xe máy chuyên dùng (trừ cao tốc)</td><td>40</td><td>40</td></tr></tbody></table>\n<p>Mẹo nhớ: <b>ngoài khu dân cư, đường đôi 90–80–70–60, đường hai chiều trừ đi 10</b>. Trong khu dân cư chỉ có <b>60 / 50</b>.</p>\n<p><b>Khoảng cách an toàn</b> khi không có biển (câu 158–161): <b>60 km/h → 35 m · &gt; 60–80 → 55 m · &gt; 80–100 → 70 m · &gt; 100–120 → 100 m</b>.</p>\n<p><b>Các số khác:</b></p>\n<table><thead><tr><th>Nội dung</th><th>Đáp án</th><th>Câu</th></tr></thead><tbody><tr><td>Tuổi được cấp GPLX hạng B (ô tô ≤ 8 chỗ, mô tô ≤ 125 cm³)</td><td><b>18</b></td><td>119</td></tr><tr><td>Hạng C1 (tải 3,5–7,5 t)</td><td>18</td><td>118</td></tr><tr><td>Lái xe khách 16–29 chỗ / trên 29 chỗ</td><td><b>24</b> / <b>27</b> tuổi</td><td>122 / 120</td></tr><tr><td>Tuổi tối đa lái xe khách &gt; 29 chỗ</td><td>nam <b>57</b>, nữ <b>55</b></td><td>121</td></tr><tr><td>Lái xe liên tục (kinh doanh vận tải)</td><td>không quá <b>4 giờ</b></td><td>171</td></tr><tr><td>Thời gian làm việc / ngày</td><td>không quá <b>10 giờ</b></td><td>172</td></tr><tr><td>Được dùng còi trong khu đông dân cư</td><td><b>05 giờ – 22 giờ</b></td><td>49</td></tr><tr><td>Đỗ xe: bánh xe cách lề tối đa</td><td><b>0,25 m</b></td><td>60</td></tr><tr><td>Phố hẹp: cách xe đỗ ngược chiều tối thiểu</td><td><b>20 m</b></td><td>61</td></tr><tr><td>Điểm GPLX</td><td><b>12 điểm</b>; không bị trừ trong <b>12 tháng</b> → phục hồi đủ; bị trừ hết → sau <b>06 tháng</b> được kiểm tra lại</td><td>140, 141</td></tr><tr><td>Niên hạn xe tải / xe chở người &gt; 8 chỗ</td><td><b>25</b> / <b>20</b> năm</td><td>277, 278</td></tr><tr><td>Kéo rơ moóc (hạng BE/CE/DE)</td><td>rơ moóc <b>trên 750 kg</b></td><td>133–135</td></tr></tbody></table>"
+      },
+      {
+       "id": "meo-6",
+       "num": "6",
+       "title": "Sa hình (115 câu) — phải nhìn hình, nhưng có thứ tự cố định",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<p><b>\"Nhất chớm – nhì ưu – tam đường – tứ hướng\":</b></p>\n<ol><li><b>Chớm</b>: xe <b>đã vào</b> giao lộ trước thì đi trước. Ví dụ câu 493: xe con (A) đi trước cả xe cứu thương.</li><li><b>Ưu</b>: xe ưu tiên, theo <b>thứ tự luật định</b> (Điều 27, Luật 36/2024): <b>xe chữa cháy → xe quân sự, công an, kiểm sát làm nhiệm vụ khẩn cấp, đoàn xe có CSGT dẫn đường → xe cứu thương → xe hộ đê, cứu nạn, thiên tai → đoàn xe tang</b>.</li><li><b>Đường</b>: xe trên <b>đường ưu tiên / đường chính</b> đi trước xe từ đường nhánh, <b>từ bất kỳ hướng nào</b> (Điều 22 khoản 1).</li><li><b>Hướng</b> (giao lộ cùng cấp):<ul><li><b>không có vòng xuyến → nhường xe bên PHẢI</b>;</li><li><b>có vòng xuyến → nhường xe bên TRÁI</b> (Điều 22, câu 92 và 93 đều là điểm liệt).</li><li>Bên phải trống thì thứ tự hay gặp: <b>rẽ phải → đi thẳng → rẽ trái</b>.</li></ul></li></ol>\n<p>Ngoài ra:</p>\n<ul><li>Khoảng một nửa câu sa hình (53/115 theo cách phân loại câu hỏi) là dạng \"đúng hay sai / có được không\". Xe ưu tiên <b>đang phát tín hiệu</b> thì <b>không được vượt</b> (câu 98). Xe CSGT <b>không phát tín hiệu</b> thì <b>được vượt khi an toàn</b> (câu 97).</li><li>Câu có ý \"Cả ba hướng\" thì ý đó gần như luôn sai (1/9).</li></ul>"
+      },
+      {
+       "id": "meo-7",
+       "num": "7",
+       "title": "Biển báo (185 câu) — nhận theo hình dạng và màu (QCVN 41:2024)",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<table><thead><tr><th>Nhóm</th><th>Hình dạng, màu</th><th>Ý nghĩa</th></tr></thead><tbody><tr><td>Biển <b>cấm</b></td><td>Tròn, <b>viền đỏ</b>, nền trắng, hình vẽ đen</td><td>Cấm làm gì đó</td></tr><tr><td>Biển <b>hiệu lệnh</b></td><td>Tròn, <b>nền xanh</b>, hình trắng</td><td>Bắt buộc làm (đi hướng, tốc độ tối thiểu…)</td></tr><tr><td>Biển <b>nguy hiểm, cảnh báo</b></td><td><b>Tam giác</b>, viền đỏ, nền vàng</td><td>Báo trước nguy hiểm</td></tr><tr><td>Biển <b>chỉ dẫn</b></td><td>Vuông / chữ nhật, nền xanh</td><td>Thông tin, chỉ đường</td></tr><tr><td>Biển <b>phụ</b></td><td>Vuông / chữ nhật, nền trắng</td><td>Bổ sung cho biển chính (khoảng cách, phạm vi…)</td></tr></tbody></table>\n<ul><li>Số trên <b>biển tròn viền đỏ</b> là <b>tốc độ tối đa</b>. Số trên <b>biển tròn nền xanh</b> là <b>tốc độ tối thiểu</b> (câu 364, 366).</li><li>Câu \"Biển nào…\" có ý \"Cả hai/ba biển\" thì ý đó chỉ đúng 18 %. Hãy so từng biển với tên gọi trong câu hỏi.</li><li>Trong app, trò <b>🚸 Ghép biển báo</b> dùng 21 cặp biển – ý nghĩa lấy từ bộ đề. Chơi để nhớ hình.</li></ul>"
+      },
+      {
+       "id": "meo-8",
+       "num": "8",
+       "title": "60 câu điểm liệt — nhớ theo chủ đề",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<table><thead><tr><th>Chủ đề</th><th>Câu</th><th>Đáp án theo kiểu</th></tr></thead><tbody><tr><td>Rượu bia, ma tuý, đua xe, giao xe cho người không đủ điều kiện</td><td>19–28, 30</td><td>\"<b>Bị nghiêm cấm</b>\" / \"<b>Cả hai (ba) ý trên</b>\". Đua xe: chỉ khi <b>được cơ quan có thẩm quyền cấp phép</b>; đua trái phép → <b>xử lý hành chính hoặc hình sự tuỳ mức độ</b></td></tr><tr><td>Hỏi hành vi bị cấm khi lái</td><td>32, 52, 72</td><td>Chọn <b>hành vi nguy hiểm</b>: lạng lách, đánh võng, rú ga; <b>cầm điện thoại</b>; đi dàn hàng ngang</td></tr><tr><td>Xe máy và người ngồi sau</td><td>63–74</td><td>\"<b>Không được phép</b>\", \"<b>Không được sử dụng</b>\" (ô dù), \"<b>Buông cả hai tay…</b>\", mũ bảo hiểm <b>cài quai đúng quy cách</b></td></tr><tr><td>Vượt, quay đầu, lùi</td><td>47, 48, 53, 55, 58, 85, 86</td><td>Cầu hẹp, đường cong, chỗ khuất → <b>không được vượt / không được lùi</b></td></tr><tr><td>Nhường đường</td><td>87–93, 198, 253</td><td>Xuống dốc <b>nhường xe lên dốc</b>; vòng xuyến bên <b>trái</b>, không vòng xuyến bên <b>phải</b>; đường nhánh nhường đường chính; <b>nhường người đi bộ</b></td></tr><tr><td>Chỗ nguy hiểm</td><td>34, 35, 90, 163, 165, 167, 215, 226, 245</td><td>\"<b>Quan sát, giảm tốc độ hoặc dừng lại để bảo đảm an toàn</b>\"</td></tr><tr><td>Kỹ thuật lái</td><td>206, 252, 254, 255, 260</td><td>Xuống dốc <b>về số thấp / phanh cả trước lẫn sau</b>; gọi điện → <b>dừng xe ở nơi cho phép</b>; thói quen nguy hiểm = <b>chỉ dùng phanh trước</b>; tay ga <b>tăng từ từ, giảm thật nhanh</b></td></tr></tbody></table>\n<p>Nguồn danh sách: 30/60 câu có trong Phụ lục 1–2 bản PDF chính thức của Công văn 2262. 30 câu còn lại lấy theo hai nguồn khác nhau cho kết quả trùng khớp (chưa có bản Phụ lục III gốc).</p>"
+      },
+      {
+       "id": "meo-9",
+       "num": "9",
+       "title": "Bẫy: câu giống nhau, đáp án khác nhau",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<p>Có <b>77 cặp câu</b> gần như trùng chữ (≥ 90 %) nhưng <b>khác đáp án</b>. Ví dụ:</p>\n<ul><li><b>Câu 64 và 65</b>: câu hỏi trùng 100 %, chỉ khác bộ phương án. Đáp án đều bắt đầu bằng \"<b>Buông cả hai tay…</b>\", nhưng vế sau khác nhau.</li><li><b>Câu 145–156</b> (tốc độ): chỉ khác \"<b>trong / ngoài</b> khu đông dân cư\", \"<b>đường đôi / hai chiều</b>\" và con số km/h.</li><li><b>Câu 131–135</b> (hạng GPLX D, D1, BE, CE, DE).</li></ul>\n<p>Học thuộc theo <b>nội dung đáp án</b>, không theo số câu hay vị trí. Đọc kỹ đúng những chữ khác nhau đó.</p>"
+      },
+      {
+       "id": "meo-10",
+       "num": "10",
+       "title": "Cách dùng app để học (thay cho học mẹo)",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<ol><li><b>❤️ Sinh tồn</b> và <b>Ôn tập → 60 câu điểm liệt</b>: ôn đến khi đúng hết. Sai một câu điểm liệt là trượt dù đúng 29/30.</li><li><b>🗺️ Hành trình</b>: chạy hết chương 5 (biển báo, 19 chặng) và chương 6 (sa hình, 12 chặng). Đây là nơi mẹo không giúp được.</li><li><b>Chương 1 (180 câu)</b>: dùng phần <b>Từ khoá</b> và <b>Học thuộc các con số</b> ở trên để loại nhanh, sau đó <b>⚡ Chớp nhoáng</b> với nguồn \"Câu đang sai\".</li><li>Thi thử đến khi <b>đạt liên tục 5 lần</b> (huy hiệu \"Phong độ\") rồi mới đi thi.</li></ol>"
+      },
+      {
+       "id": "meo-11",
+       "num": "11",
+       "title": "Cách đo và giới hạn",
+       "source": "Thống kê trên toàn bộ 600 câu (Cục CSGT 2025); mỗi mẹo kèm tỉ lệ đúng đo được",
+       "html": "<ul><li>Mỗi mẹo được kiểm trên toàn bộ 600 câu: mẹo <b>áp dụng</b> cho bao nhiêu câu, chọn <b>đúng</b> bao nhiêu, so với <b>đoán bừa</b> (1/số ý).</li><li>Mẹo được rút ra từ chính bộ câu này, nên con số mô tả bộ đề này, không suy rộng cho bộ đề khác. Khi bộ đề đổi (dự kiến từ 01/3/2027 theo TT 108/2026), cần đo lại.</li><li>Ngưỡng tốc độ và khoảng cách lấy từ đáp án của bộ đề (Thông tư 38/2024/TT-BGTVT). Thứ tự xe ưu tiên và quy tắc nhường đường trích Điều 22 và 27 Luật 36/2024/QH15 (bản hợp nhất 55/VBHN-VPQH). Bảng hình dạng biển là kiến thức chung theo QCVN 41:2024.</li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "luat",
    "title": "Luật Trật tự, an toàn giao thông đường bộ",
    "source": "Luật 36/2024/QH15, bản hợp nhất 55/VBHN-VPQH",
